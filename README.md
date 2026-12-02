@@ -16,9 +16,9 @@
 
 ## ✨ 旗舰作品 · Flagship — [dsh-design-studio](https://github.com/OrderG-X/dsh-design-studio)
 
-> **DSH 右侧栏 AI 设计工作台（v2.2）**：一句话出三方向，挑中做全套。内置/配套 **100 套模板**（含数据大屏、简历、单据证书等 12 类）、**46 套风格墙**（一键试穿）、**122 个可交互组件**，支持点选与画笔标注、版本对比、一键导出 PNG / PDF / PPT / HTML 与转代码（React / Vue / Next.js / uni-app / 嵌入式 LVGL & QML）。
+> **DSH 右侧栏 AI 设计工作台（v2.3）**：一句话出三方向，挑中做全套。内置/配套 **100 套模板**（含数据大屏、简历、单据证书等 12 类）、**46 套风格墙**（一键试穿）、**122 个可交互组件**、**设计规范 0 Token 可视化新建与编辑**，支持点选与画笔标注、版本对比、一键导出 PNG / PDF / PPT / HTML 与转代码（React / Vue / Next.js / uni-app / 嵌入式 LVGL & QML）。
 >
-> *AI design workbench in the DSH right sidebar: 100 templates, 46 try-on styles, 122 interactive components, click/brush editing, version compare, multi-format export & pixel-checked code handoff.*
+> *AI design workbench in the DSH right sidebar: 100 templates, 46 try-on styles, 122 interactive components, zero-token visual design guidelines editor, click/brush editing, version compare, multi-format export & pixel-checked code handoff.*
 
 <div align="center">
   <a href="https://github.com/OrderG-X/dsh-design-studio">
@@ -53,4 +53,4 @@
 
 - **[StoryEngine](https://github.com/OrderG-X/StoryEngine)** — 你来写，AI 管账：100% 本地长篇小说桌面写作软件，逐章记账、查前后矛盾与设定本 · *Local-first AI novel writing studio with story bible & continuity checks*
 - **[kimi-quota-statusline](https://github.com/OrderG-X/kimi-quota-statusline)** — Kimi Code CLI 状态栏插件：实时官方额度（5h/7d）、Token 花费、TPS 与 Swarm 动效 · *Live quota, cost & TPS statusline for Kimi Code CLI*
-- **[dsh-design-gallery](https://github.com/OrderG-X/dsh-design-gallery)** — 设计工作台公共设计库源码（100 套模板 + 46 套风格卡 + 5 套设计系统，支持社区投稿）· *Community gallery & catalog powering Design Studio*
+- **[dsh-design-gallery](https://github.com/OrderG-X/dsh-design-gallery)** — 设计工作台公共设计库源码（100 套模板 + 46 套风格卡 + 5 套设计规范，支持社区投稿）· *Community gallery & catalog powering Design Studio*
