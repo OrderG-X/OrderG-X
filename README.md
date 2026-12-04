@@ -2,7 +2,7 @@
 
 # Hi, I'm OrderG-X 👋
 
-**开源 AI 设计与效率工具作者 · Building open-source plugins for [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness)**
+**平时给 [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) 写开源插件 · Building open-source plugins for DeepSeek Harness (DSH)**
 
 <p>
   <a href="https://orderg-x.github.io"><img src="https://img.shields.io/badge/Website-orderg--x.github.io-4D6BFE?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
@@ -14,7 +14,7 @@
 
 ---
 
-## ✨ 旗舰作品 · Flagship — [dsh-design-studio](https://github.com/OrderG-X/dsh-design-studio)
+## 🎨 [dsh-design-studio](https://github.com/OrderG-X/dsh-design-studio) · DSH 设计工作台
 
 > **DSH 右侧栏 AI 设计工作台（v2.4）**：一句话出三方向，挑中做全套。内置/配套 **106 套模板**（含嵌入式 HMI、数据大屏、简历等 13 类）、**50 套风格墙**（一键试穿）、**132 个可交互组件**、**1,506 个单色图标库**（110 离线内置）、**设计规范 0 Token 可视化新建与编辑**，支持点选与画笔标注、版本对比、一键导出 PNG / PDF / PPT / HTML 与转代码（React / Vue / Next.js / uni-app / 嵌入式 LVGL & QML）。
 >
@@ -53,4 +53,4 @@
 
 - **[StoryEngine](https://github.com/OrderG-X/StoryEngine)** — 你来写，AI 管账：100% 本地长篇小说桌面写作软件，逐章记账、查前后矛盾与设定本 · *Local-first AI novel writing studio with story bible & continuity checks*
 - **[kimi-quota-statusline](https://github.com/OrderG-X/kimi-quota-statusline)** — Kimi Code CLI 状态栏插件：实时官方额度（5h/7d）、Token 花费、TPS 与 Swarm 动效 · *Live quota, cost & TPS statusline for Kimi Code CLI*
-- **[dsh-design-gallery](https://github.com/OrderG-X/dsh-design-gallery)** — 设计工作台公共设计库源码（100 套模板 + 46 套风格卡 + 5 套设计规范，支持社区投稿）· *Community gallery & catalog powering Design Studio*
+- **[dsh-design-gallery](https://github.com/OrderG-X/dsh-design-gallery)** — 设计工作台公共设计库源码（106 套模板 + 50 套风格卡 + 5 套设计规范，支持社区投稿）· *Community gallery & catalog powering Design Studio*
