@@ -16,9 +16,9 @@
 
 ## ✨ 旗舰作品 · Flagship — [dsh-design-studio](https://github.com/OrderG-X/dsh-design-studio)
 
-> **DSH 右侧栏 AI 设计工作台（v2.3）**：一句话出三方向，挑中做全套。内置/配套 **100 套模板**（含数据大屏、简历、单据证书等 12 类）、**46 套风格墙**（一键试穿）、**122 个可交互组件**、**设计规范 0 Token 可视化新建与编辑**，支持点选与画笔标注、版本对比、一键导出 PNG / PDF / PPT / HTML 与转代码（React / Vue / Next.js / uni-app / 嵌入式 LVGL & QML）。
+> **DSH 右侧栏 AI 设计工作台（v2.4）**：一句话出三方向，挑中做全套。内置/配套 **106 套模板**（含嵌入式 HMI、数据大屏、简历等 13 类）、**50 套风格墙**（一键试穿）、**132 个可交互组件**、**1,506 个单色图标库**（110 离线内置）、**设计规范 0 Token 可视化新建与编辑**，支持点选与画笔标注、版本对比、一键导出 PNG / PDF / PPT / HTML 与转代码（React / Vue / Next.js / uni-app / 嵌入式 LVGL & QML）。
 >
-> *AI design workbench in the DSH right sidebar: 100 templates, 46 try-on styles, 122 interactive components, zero-token visual design guidelines editor, click/brush editing, version compare, multi-format export & pixel-checked code handoff.*
+> *AI design workbench in the DSH right sidebar: 106 templates, 50 try-on styles, 132 interactive components, 1,506 monochrome icons, embedded HMI suite, zero-token visual design guidelines editor, click/brush editing, version compare, multi-format export & pixel-checked code handoff.*
 
 <div align="center">
   <a href="https://github.com/OrderG-X/dsh-design-studio">
@@ -26,7 +26,7 @@
   </a>
 </div>
 
-| 100 套全品类模板库 · Templates | v2.2 新增：数据大屏 · 简历 · 单据证书 |
+| 106 套全品类模板库 · Templates | v2.2 新增：数据大屏 · 简历 · 单据证书 |
 | :---: | :---: |
 | <a href="https://github.com/OrderG-X/dsh-design-studio"><img src="https://raw.githubusercontent.com/OrderG-X/dsh-design-studio/main/assets/market/templates-100.jpg" alt="100 Templates" width="400" /></a> | <a href="https://github.com/OrderG-X/dsh-design-studio"><img src="https://raw.githubusercontent.com/OrderG-X/dsh-design-studio/main/assets/market/new-kinds.jpg" alt="Dashboard Resume Documents" width="400" /></a> |
 
@@ -40,7 +40,7 @@
 
 | 插件 · Plugin | 包名 · Package | 一句话介绍 · What it does |
 | :--- | :--- | :--- |
-| **[dsh-design-studio](https://github.com/OrderG-X/dsh-design-studio)** | `dsh-design-studio` | AI 设计工作台：100 套模板、46 套风格墙、122 个真组件，点选即改、一键转代码 · *AI design canvas, library & code handoff* |
+| **[dsh-design-studio](https://github.com/OrderG-X/dsh-design-studio)** | `dsh-design-studio` | AI 设计工作台：106 套模板、50 套风格墙、132 个真组件与 1,506 个图标（含嵌入式 HMI），点选即改、一键转代码 · *AI design canvas, library & code handoff* |
 | **[dsh-chrome-bridge](https://github.com/OrderG-X/dsh-chrome-bridge)** | `dsh-chrome-bridge` | 让 AI 直接操作你正在用的 Chrome（Native Messaging + CDP，免端口免配置，已上架 Chrome 商店）· *Drive your real Chrome via native CDP* |
 | **[dsh-mac-computer-use](https://github.com/OrderG-X/dsh-mac-computer-use)** | `dsh-mac-computer-use` | 视觉优先的 macOS 桌面操控（OCR 识字定位 + 编号点按 + 后台键鼠，不依赖无障碍树）· *Vision-first macOS desktop control* |
 | **[dsh-mobile](https://github.com/OrderG-X/dsh-mobile)** | `@orderg-x/dsh-mobile` | 扫二维码在手机浏览器远程看电脑上的 DSH 任务，随时审批和追问（内置 Cloudflare 隧道）· *Control DSH from your phone via QR* |
